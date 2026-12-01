@@ -16,6 +16,7 @@ def plot_sensor_test_topomaps(
     title_prefix,
     p_value_column="p_value",
     threshold=0.01,
+    vlim=None,
 ):
     """Plot sensor means, optionally marking sensors by p-value."""
     output_base = Path(output_base)
@@ -57,6 +58,7 @@ def plot_sensor_test_topomaps(
             axes=ax,
             cmap="RdBu_r",
             contours=0,
+            vlim=vlim,
             mask=marked[picks] if p_value_column is not None else None,
             mask_params=mask_params,
             show=False,
