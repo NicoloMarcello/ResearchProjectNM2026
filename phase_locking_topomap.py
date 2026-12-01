@@ -19,8 +19,8 @@ default_data_root = (
     Path(os.environ["MEG_DATA_ROOT"])
     if os.environ.get("MEG_DATA_ROOT")
     else Path(
-        r"\\\\rdp.arc.ucl.ac.uk\\ritd-ag-project-rd01pz-dbush99"
-        r"\\Katja Button Press Data\\s05"
+        r"//rdp.arc.ucl.ac.uk/ritd-ag-project-rd01pz-dbush99/"
+        r"Katja Button Press Data/s05"
     )
 )
 reference_subject_id = "05"
