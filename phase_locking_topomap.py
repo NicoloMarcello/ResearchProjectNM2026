@@ -78,6 +78,7 @@ def main():
         colorbar_label="Mean resultant length",
         title_prefix="Mean participant phase-locking",
         p_value_column=None,
+        vlim=(0.3, 0.7),
     )
     print("Participants averaged:", len(participant_phase_locking_table))
     print("Sensors plotted:", len(results))
