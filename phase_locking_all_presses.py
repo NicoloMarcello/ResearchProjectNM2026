@@ -161,7 +161,7 @@ def main():
     parser.add_argument(
         "--data-root",
         default=data_root,
-        help="MEG export directory (defaults to MEG_DATA_ROOT).",
+        help="MEG export directory (defaults to the configured UCL MEG folder).",
     )
     parser.add_argument(
         "--button-press-times-file",
