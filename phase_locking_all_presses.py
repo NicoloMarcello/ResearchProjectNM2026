@@ -5,7 +5,6 @@ extracts phase at every valid button-press time across all trials, and uses
 scipy.stats.directional_stats to calculate one mean resultant length per sensor.
 The output has one row per participant and one column per MEG sensor.
 Larger values indicate more concentrated press phases across the participant's trials.
-The values are descriptive and are not significance tests.
 """
 
 import argparse
